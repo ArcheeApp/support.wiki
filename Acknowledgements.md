@@ -1,0 +1,4 @@
+- Charles the CSS Corgi [Codepen](https://codepen.io/JayJay89/pen/aNmoYR) (MIT Licensed)
+- freeicons.io for our favicon (Commercial License)
+- [Tailwind CSS](https://tailwindcss.com/)
+- Andja Boljesic for being our muse!
