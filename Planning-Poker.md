@@ -12,4 +12,10 @@ If there is a wide variation in estimates, the team members discuss their reason
 
 ![Choose Room](https://cdn.discordapp.com/attachments/1027186342620299315/1099699997626347520/chrome_xsv1mOg6xr.png)
 
+2. Pick the amount of time, or story points you think a task should take.
+
+![Table](https://media.discordapp.net/attachments/1027186342620299315/1099299553565483028/image.png?width=969&height=805)
+
+3. Click **Reveal Cards**. This will give an estimate on how many story points you should allocate.
+
  
