@@ -18,4 +18,8 @@ If there is a wide variation in estimates, the team members discuss their reason
 
 3. Click **Reveal Cards**. This will give an estimate on how many story points you should allocate.
 
+![Results](https://cdn.discordapp.com/attachments/1027186342620299315/1099701492933476453/chrome_KKhlZPkjz5.png)
+
+For any Bugs or feature requests, please make a post [here](https://github.com/ArcheeApp/support/issues/new/choose).
+
  
