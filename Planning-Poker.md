@@ -8,6 +8,10 @@ If there is a wide variation in estimates, the team members discuss their reason
 
 # How do you play on Archee?
 
+You can play Planning Poker either as a scrum master/sprint planner or developer.
+
+## For Developers
+
 1. Start by joining a room [here](https://archeeapp.com/poker). Choose an existing room name that someone else in your team has joined, or select a random name of your choice, a temporary room will be created for you.
 
 ![Choose Room](https://cdn.discordapp.com/attachments/1027186342620299315/1099699997626347520/chrome_xsv1mOg6xr.png)
@@ -16,10 +20,22 @@ If there is a wide variation in estimates, the team members discuss their reason
 
 ![Table](https://media.discordapp.net/attachments/1027186342620299315/1099299553565483028/image.png?width=969&height=805)
 
-3. Click **Reveal Cards**. This will give an estimate on how many story points you should allocate.
+For any Bugs or feature requests, please make a post [here](https://github.com/ArcheeApp/support/issues/new/choose).
+
+## For Scrum Masters/Sprint Planners
+
+Follow step 1, the same as developers.
+
+2. Toggle on spectator mode. This will allow you to watch the room without making a vote and influencing the score.
+
+![SpectatorMode](https://cdn.discordapp.com/attachments/1027186342620299315/1101142763539542077/chrome_UhbrvDe2DD.png)
+
+3. Click **Reveal Cards** after everybody is finished estimating.
 
 ![Results](https://cdn.discordapp.com/attachments/1027186342620299315/1099701492933476453/chrome_KKhlZPkjz5.png)
 
-For any Bugs or feature requests, please make a post [here](https://github.com/ArcheeApp/support/issues/new/choose).
+4. Have a discussion with your team, and point out outliers on the estimates.
+
+5. Come to a conclusion of how much time/how many story points to assign to the task.
 
  
