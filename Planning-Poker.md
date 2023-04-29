@@ -6,6 +6,12 @@ During a planning poker session, team members are presented with a task or story
 
 If there is a wide variation in estimates, the team members discuss their reasoning and assumptions, and then they repeat the process until a consensus is reached. This process allows the team to arrive at a more accurate estimate of the effort required to complete a task, and can help prevent misunderstandings and miscommunication between team members.
 
+# Why Archee?
+
+Planning Poker is not a new concept, but what's available currently in the market is often relatively outdated, hidden behind paywalls, or has poor UX and is difficult to use and understand.
+
+Archee takes the concept of planning poker and simplifies it for the user. We present it to you exactly as how you would expect it, no BS. Pick a card face down, reveal it when ready. We use a modern stack, built in React, TypeScript, Tailwind and Websockets to give you the best, seamless user experience. No random refreshing, everything handled for you with an attractive and easy to understand user interface. 
+
 # How do you play on Archee?
 
 You can play Planning Poker either as a scrum master/sprint planner or developer.
