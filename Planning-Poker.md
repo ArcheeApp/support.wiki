@@ -10,7 +10,9 @@ If there is a wide variation in estimates, the team members discuss their reason
 
 Planning Poker is not a new concept, but what's available currently in the market is often relatively outdated, hidden behind paywalls, or has poor UX and is difficult to use and understand.
 
-Archee takes the concept of planning poker and simplifies it for the user. We present it to you exactly as how you would expect it, no BS. Pick a card face down, reveal it when ready. We use a modern stack, built in React, TypeScript, Tailwind and Websockets to give you the best, seamless user experience. No random refreshing, everything handled for you with an attractive and easy to understand user interface. 
+Archee takes the concept of planning poker and simplifies it for the user. We present it to you exactly as how you would expect it, no BS. Pick a card face down, reveal it when ready. We use a modern stack, built in React, TypeScript, Tailwind and Websockets to give you the best, seamless user experience. No random refreshing, everything handled for you with an attractive and easy to understand user interface.
+
+Note: JIRA Server and JIRA Cloud configurations are currently available only by request only. Please [contact us](https://archeeapp.com/our-team) for more information.
 
 # How do you play on Archee?
 
@@ -43,5 +45,11 @@ Follow step 1, the same as developers.
 4. Have a discussion with your team, and point out outliers on the estimates.
 
 5. Come to a conclusion of how much time/how many story points to assign to the task.
+
+# Additional Information
+
+While playing Planning Poker on Archee, don't forget the fundamentals of planning poker. Remember that the end goal is the best estimate for your team.
+
+Don't hesitate to have open discussions and good conversation about each ticket.
 
  
