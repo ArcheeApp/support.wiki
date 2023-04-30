@@ -10,7 +10,7 @@ If there is a wide variation in estimates, the team members discuss their reason
 
 Planning Poker is not a new concept, but what's available currently in the market is often relatively outdated, hidden behind paywalls, or has poor UX and is difficult to use and understand.
 
-Archee takes the concept of planning poker and simplifies it for the user. We present it to you exactly as how you would expect it, no BS. Pick a card face down, reveal it when ready. We use a modern stack, built in React, TypeScript, Tailwind and Websockets to give you the best, seamless user experience. No random refreshing, everything handled for you with an attractive and easy to understand user interface.
+Archee takes the concept of planning poker and simplifies it for the user. Pick a card face down, reveal it when ready. We use a modern stack, built in NextJS, TypeScript, Tailwind and Websockets to give you the best, seamless user experience. No random refreshing, everything handled for you with an attractive and easy to understand user interface.
 
 Note: JIRA Server is unavailable in open beta, and JIRA Cloud configurations are currently available by request only. Please [contact us](https://archeeapp.com/our-team) for more information.
 
