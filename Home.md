@@ -11,3 +11,7 @@ Coming soon:
 - Retro Board
 
 ![Archee](https://cdn.discordapp.com/attachments/1027186342620299315/1099682122358341723/image.png)
+
+# Why Archee?
+
+Archee takes many concepts of agile development and planning, and simplifies it for the user. We present the tools exactly as how you would expect it, no BS. Pick a card face down, reveal it when ready. We use a modern stack, built in NextJS, TypeScript, Tailwind and Websockets to give you the best, seamless user experience.
